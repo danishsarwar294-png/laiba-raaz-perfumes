@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>LAIBA RAAZ PERFUMES | Luxury Fragrances</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ==========================================
+     NAVBAR
+========================================== -->
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <h2>LAIBA RAAZ</h2>
+
+        <span>PERFUMES</span>
+
+    </div>
+
+
+    <nav id="mobile-nav">
+
+        <a href="index.html">Home</a>
+
+        <a href="#shop">Shop</a>
+
+        <a href="#about">About</a>
+
+        <a href="#owner">Owner</a>
+
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+
+    <div class="navbar-right">
+
+        <div
+            class="cart"
+            onclick="openCart()"
+            title="View Cart"
+        >
+
+            🛒
+
+            <span id="cart-count">0</span>
+
+        </div>
+
+
+        <button
+            type="button"
+            class="menu-btn"
+            onclick="toggleMobileMenu()"
+            aria-label="Open Menu"
+        >
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<!-- ==========================================
+     HERO
+========================================== -->
+
+<section
+    class="hero"
+    id="home"
+>
+
+    <div class="hero-bg"></div>
+
+
+    <div class="hero-content">
+
+        <p class="small-title">
+            LAIBA PERFUMES
+        </p>
+
+
+        <h1>
+
+            Discover Your
+
+            <br>
+
+            <span>Signature Scent</span>
+
+        </h1>
+
+
+        <p class="description">
+
+            Elegant fragrances crafted to make
+            every moment unforgettable.
+
+        </p>
+
+
+        <a
+            href="#shop"
+            class="shop-btn"
+        >
+            SHOP NOW
+        </a>
+
+    </div>
+
+
+    <div class="hero-dots">
+
+        <span class="active"></span>
+
+        <span></span>
+
+        <span></span>
+
+        <span></span>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     SHOP
+========================================== -->
+
+<section
+    class="shop"
+    id="shop"
+>
+
+    <div class="section-title">
+
+        <p>
+            OUR COLLECTION
+        </p>
+
+        <h2>
+            Best Sellers
+        </h2>
+
+    </div>
+
+
+    <div class="products">
+
+
+        <!-- NOIR -->
+
+        <div
+            class="product-card"
+            onclick="openProduct('noir')"
+        >
+
+            <div class="product-image">
+
+                <span>
+                    NEW
+                </span>
+
+
+                <img
+                    src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=80"
+                    alt="Laiba Noir Perfume"
+                >
+
+            </div>
+
+
+            <div class="product-info">
+
+                <h3>
+                    Laiba Noir
+                </h3>
+
+                <p>
+                    Men's Perfume
+                    300ML
+                </p>
+
+                <h4>
+                    Rs. 3,999
+                </h4>
+
+
+                <button
+                    type="button"
+                    onclick="event.stopPropagation(); addToCart('Laiba Noir', 3999, 'https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=80')"
+                >
+                    ADD TO CART
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ROSE -->
+
+        <div
+            class="product-card"
+            onclick="openProduct('rose')"
+        >
+
+            <div class="product-image pink">
+
+                <img
+                    src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=800&q=80"
+                    alt="Laiba Rose Perfume"
+                >
+
+            </div>
+
+
+            <div class="product-info">
+
+                <h3>
+                    Laiba Rose
+                </h3>
+
+                <p>
+                    Women's Perfume
+                </p>
+
+                <h4>
+                    Rs. 4,499
+                </h4>
+
+
+                <button
+                    type="button"
+                    onclick="event.stopPropagation(); addToCart('Laiba Rose', 4499, 'https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=800&q=80')"
+                >
+                    ADD TO CART
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- OUD -->
+
+        <div
+            class="product-card"
+            onclick="openProduct('oud')"
+        >
+
+            <div class="product-image gold">
+
+                <img
+                    src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=800&q=80"
+                    alt="Laiba Oud Perfume"
+                >
+
+            </div>
+
+
+            <div class="product-info">
+
+                <h3>
+                    Laiba Oud
+                </h3>
+
+                <p>
+                    Unisex Perfume
+                </p>
+
+                <h4>
+                    Rs. 4,999
+                </h4>
+
+
+                <button
+                    type="button"
+                    onclick="event.stopPropagation(); addToCart('Laiba Oud', 4999, 'https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=800&q=80')"
+                >
+                    ADD TO CART
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     ABOUT
+========================================== -->
+
+<section
+    class="about"
+    id="about"
+>
+
+    <div class="about-content">
+
+        <p>
+            THE LAIBA RAAZ STORY
+        </p>
+
+
+        <h2>
+
+            A Fragrance
+
+            <br>
+
+            <span>
+                Made For You
+            </span>
+
+        </h2>
+
+
+        <p>
+
+            At Laiba Raaz Perfumes, we believe that
+            fragrance is more than just a scent.
+            It is a reflection of your personality,
+            memories and style.
+
+        </p>
+
+
+        <a
+            href="#contact"
+            class="shop-btn"
+        >
+            CONTACT US
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     OWNER / FOUNDER
+========================================== -->
+
+<section
+    class="owner-section"
+    id="owner"
+>
+
+
+    <div class="owner-image">
+
+        <img
+            src="https://irfe.com/wp-content/uploads/2024/05/Ultimate-Guide-to-Choosing-Designer-Perfume-for-Women-248908806-768x768.jpg"
+            alt="Laiba Raaz Perfumes Founder"
+        >
+
+    </div>
+    
+
+
+    <div class="owner-content">
+
+        <p class="owner-label">
+            MEET THE FOUNDER
+        </p>
+
+
+        <h2>
+
+            The Vision Behind
+
+            <span>
+                Laiba Raaz
+            </span>
+
+        </h2>
+
+
+        <p>
+
+            Laiba Raaz Perfumes was created with
+            a passion for elegant fragrances,
+            timeless style and unforgettable
+            experiences.
+
+        </p>
+
+
+        <p>
+
+            Every fragrance is carefully selected
+            to bring luxury, confidence and
+            personality to your everyday life.
+
+        </p>
+
+
+        <h3>
+            Founder & Owner
+        </h3>
+
+
+        <p class="owner-name">
+            Danish Sarwar    &     Zuhair Hussain 
+        </p>
+       
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer id="contact">
+
+    <h2>
+        LAIBA RAAZ
+    </h2>
+
+
+    <p>
+        PERFUMES
+    </p>
+
+
+    <a
+        href="https://wa.me/923443752786"
+        class="whatsapp-contact"
+        target="_blank"
+        rel="noopener"
+        aria-label="Contact Laiba Raaz Perfumes on WhatsApp"
+    >
+
+        <span class="whatsapp-icon">
+
+            <svg
+                viewBox="0 0 32 32"
+                aria-hidden="true"
+            >
+
+                <path d="M16.02 3C8.84 3 3 8.82 3 16c0 2.3.61 4.45 1.68 6.31L3 29l6.87-1.64A12.95 12.95 0 0 0 16.02 29C23.2 29 29 23.18 29 16S23.2 3 16.02 3zm0 23.8c-2.01 0-3.98-.54-5.7-1.56l-.41-.24-4.08.98.99-3.98-.27-.41A10.76 10.76 0 1 1 16.02 26.8z"/>
+
+                <path d="M19.11 17.39c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.14-.42-2.17-1.34-.8-.71-1.34-1.59-1.5-1.86-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.45-.46-.61-.47h-.52c-.18 0-.48.07-.73.34-.25.27-.96.94-.96 2.3s.98 2.67 1.11 2.85c.14.18 1.93 2.95 4.67 4.13.65.28 1.15.45 1.55.57.65.21 1.24.18 1.7.11.52-.08 1.6-.65 1.83-1.28.23-.63.23-1.17.16-1.28-.07-.11-.25-.18-.52-.32z"/>
+
+            </svg>
+
+        </span>
+
+
+        <span>
+            WhatsApp: +92 344 3752786
+        </span>
+
+    </a>
+
+
+    <small>
+
+        © 2026 Laiba Raaz Perfumes.
+        All Rights Reserved.
+
+    </small>
+
+</footer>
+
+
+
+<!-- ==========================================
+     CART
+========================================== -->
+
+<div
+    class="cart-section"
+    id="cart-section"
+>
+
+    <div class="cart-box">
+
+
+        <div class="cart-header">
+
+            <h2>
+                Your Cart
+            </h2>
+
+
+            <button
+                type="button"
+                onclick="closeCart()"
+            >
+                ✕
+            </button>
+
+        </div>
+
+
+        <div id="cart-items"></div>
+
+
+        <div class="cart-bottom">
+
+            <div class="total">
+
+                <span>
+                    Total
+                </span>
+
+
+                <strong id="cart-total">
+                    Rs. 0
+                </strong>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="checkout-btn"
+                onclick="openCheckout()"
+            >
+                PROCEED TO CHECKOUT
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ==========================================
+     CHECKOUT
+========================================== -->
+
+<div
+    class="checkout-section"
+    id="checkout-section"
+>
+
+    <div class="checkout-box">
+
+
+        <div class="checkout-header">
+
+            <h2>
+                Checkout
+            </h2>
+
+
+            <button
+                type="button"
+                onclick="closeCheckout()"
+            >
+                ✕
+            </button>
+
+        </div>
+
+
+        <div class="order-summary">
+
+            <h3>
+                Order Summary
+            </h3>
+
+
+            <div id="checkout-items"></div>
+
+
+            <div class="checkout-total">
+
+                <span>
+                    Total
+                </span>
+
+
+                <strong id="checkout-total">
+                    Rs. 0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <form id="checkout-form">
+
+
+            <label for="customer-name">
+                Your Name
+            </label>
+
+
+            <input
+                type="text"
+                id="customer-name"
+                placeholder="Enter your name"
+                required
+            >
+
+
+
+            <label for="customer-phone">
+                Phone Number
+            </label>
+
+
+            <input
+                type="tel"
+                id="customer-phone"
+                placeholder="03XXXXXXXXX"
+                required
+            >
+
+
+
+            <label for="customer-address">
+                Delivery Address
+            </label>
+
+
+            <textarea
+                id="customer-address"
+                placeholder="Enter complete delivery address"
+                required
+            ></textarea>
+
+
+
+            <label for="payment-method">
+                Payment Method
+            </label>
+
+
+            <select id="payment-method">
+
+                <option value="Cash on Delivery">
+                    Cash on Delivery
+                </option>
+
+            </select>
+
+
+
+            <button
+                type="submit"
+                class="whatsapp-btn"
+            >
+                ORDER ON WHATSAPP
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+<!-- ==========================================
+     SCRIPT
+========================================== -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
